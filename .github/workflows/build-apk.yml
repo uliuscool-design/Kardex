@@ -21,7 +21,7 @@ jobs:
 
       - name: Install dependencies, build web and sync Capacitor
         run: |
-          npm install --no-audit --no-fund
+          rm -f pnpm-lock.yaml package-lock.json && npm install --no-audit --no-fund
           npm run build
           npx cap sync android
 

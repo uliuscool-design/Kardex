@@ -23,7 +23,6 @@
   },
   "devDependencies": {
     "@capacitor/cli": "^7.6.11",
-    "@rollup/rollup-linux-arm64-gnu": "^4.69.0",
     "@vitejs/plugin-react": "^4.3.4",
     "autoprefixer": "^10.4.20",
     "postcss": "^8.4.49",
