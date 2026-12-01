@@ -19,12 +19,9 @@ jobs:
         with:
           node-version: 22
 
-      - name: Install pnpm
-        run: npm install -g pnpm
-
       - name: Install dependencies, build web and sync Capacitor
         run: |
-          pnpm install
+          npm install --no-audit --no-fund
           npm run build
           npx cap sync android
 
