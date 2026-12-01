@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kardex</string>
+    <string name="title_activity_main">Kardex</string>
+    <string name="package_name">com.kardex.pos</string>
+    <string name="custom_url_scheme">com.kardex.pos</string>
+</resources>

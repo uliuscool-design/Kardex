@@ -1,0 +1,10 @@
+# Dependencias y build web
+node_modules/
+dist/
+*.local
+.DS_Store
+
+# Artefactos de compilación Android (permitiendo subir android/ a Git)
+android/.gradle/
+android/build/
+android/app/build/
